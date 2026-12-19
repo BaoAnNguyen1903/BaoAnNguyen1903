@@ -47,15 +47,6 @@
 
 <hr/>
 
-<h2 align="center">📅 Contribution Activity</h2>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BaoAnNguyen1903/BaoAnNguyen1903/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/BaoAnNguyen1903/BaoAnNguyen1903/output/github-snake.svg" alt="Snake moving through my GitHub contributions" />
-  </picture>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BaoAnNguyen1903&bg_color=0e1116&color=58a6ff&line=9e4c98&point=ffffff&area_color=513b62&area=true" width="100%" alt="My GitHub activity graph" />
-</p>
-
 <h2 align="center">⚡ GitHub Stats</h2>
 <p align="center">
   <img width="390" src="https://streak-stats.demolab.com/?user=BaoAnNguyen1903&theme=onedark" alt="Contribution streak" />
