@@ -50,7 +50,5 @@
 <h2 align="center">⚡ GitHub Stats</h2>
 <p align="center">
   <img width="390" src="https://streak-stats.demolab.com/?user=BaoAnNguyen1903&theme=onedark" alt="Contribution streak" />
-  <img width="390" src="https://github-readme-stats.vercel.app/api?username=BaoAnNguyen1903&theme=onedark&include_all_commits=true" alt="GitHub statistics" />
   <br/>
-  <img width="325" src="https://github-readme-stats.vercel.app/api/top-langs/?username=BaoAnNguyen1903&theme=onedark&layout=compact" alt="Most used languages in public repositories" />
 </p>
